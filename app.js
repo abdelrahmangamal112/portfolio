@@ -10,6 +10,15 @@ const fine = matchMedia('(hover:hover) and (pointer:fine)').matches;
 /* ---------- Latest Works Stories (Kuwait & Saudi Arabia — Interactive Rotating Strip) ---------- */
 const LATEST_STORIES = [
   {
+    id: "1cSXrZJw5_xGSnDtxd3axR-aReAu_O5gv",
+    type: "video",
+    brandEn: "Turbo Automotive",
+    brandAr: "تربو للسيارات",
+    subEn: "Automotive Showroom Reel",
+    subAr: "ريلز معرض السيارات",
+    region: "KSA · KWT"
+  },
+  {
     id: "1Hyo7KOCv7VhoQUdgmlhPmptrLoErDFLh",
     type: "video",
     brandEn: "ROVA Coffee",
@@ -870,7 +879,7 @@ const I18N = {
     stories_badge: "Latest Works · Kuwait & Saudi Arabia",
     stories_title: 'Latest <span class="b">Stories</span>',
     stories_sub: "Tap any story to watch our newest productions from Kuwait and Saudi Arabia — hover to pause.",
-    stories_count: "07 New Releases",
+    stories_count: "08 New Releases",
     sec_01_eye: "01 — Selected Work",
     sec_01_title: 'Featured <span class="b">projects</span>',
     sec_vault_eye: "02 — Latest Curated Productions (Top 15)",
@@ -920,7 +929,7 @@ const I18N = {
     stories_badge: "أحدث الأعمال · الكويت والسعودية",
     stories_title: 'أحدث <span class="b">الأعمال</span>',
     stories_sub: "اضغط على أي ستوري لمشاهدة أحدث أعمالنا من الكويت والسعودية — توقف مؤقتاً عند الوقوف بالماوس.",
-    stories_count: "07 أعمال جديدة",
+    stories_count: "08 أعمال جديدة",
     sec_01_eye: "01 — أعمال مختارة",
     sec_01_title: 'أبرز <span class="b">المشاريع</span>',
     sec_vault_eye: "02 — أحدث الأعمال المختارة فقط (أفضل 15 فيديو)",
