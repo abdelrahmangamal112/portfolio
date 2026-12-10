@@ -10,7 +10,7 @@ const fine = matchMedia('(hover:hover) and (pointer:fine)').matches;
 /* ---------- Latest Works Stories (Kuwait & Saudi Arabia — Interactive Rotating Strip) ---------- */
 const LATEST_STORIES = [
   {
-    id: "1cSXrZJw5_xGSnDtxd3axR-aReAu_O5gv",
+    id: "1muvxClsajG2wVyvStjkj7dx6uy5hekMM",
     type: "video",
     brandEn: "Turbo Automotive",
     brandAr: "تربو للسيارات",
@@ -65,7 +65,7 @@ const LATEST_STORIES = [
     region: "KWT · KSA"
   },
   {
-    id: "1wIEjSd1fCVTXvDicPkkZicyND-jVjs_W",
+    id: "1CI_fDqHfxounOBHrSHdqbTfY5i9fudry",
     type: "video",
     brightBoost: true,
     brandEn: "Barq",
