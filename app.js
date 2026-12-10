@@ -7,6 +7,75 @@
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const fine = matchMedia('(hover:hover) and (pointer:fine)').matches;
 
+/* ---------- Latest Works Stories (Kuwait & Saudi Arabia — Interactive Rotating Strip) ---------- */
+const LATEST_STORIES = [
+  {
+    id: "1Hyo7KOCv7VhoQUdgmlhPmptrLoErDFLh",
+    type: "video",
+    brandEn: "ROVA Coffee",
+    brandAr: "روفا كافيه",
+    subEn: "Specialty Pour-Over Reel",
+    subAr: "ريلز القهوة المختصة",
+    region: "KWT · KSA"
+  },
+  {
+    id: "1SIoE4RTQOPZ-NjoO-rWZW38SBeJ8Pvci",
+    type: "image",
+    brandEn: "Alraei Kuwait",
+    brandAr: "الراعي — الكويت",
+    subEn: "Kuwait Delivery Campaign",
+    subAr: "حملة توصيل جميع مناطق الكويت",
+    region: "KWT"
+  },
+  {
+    id: "1QWfsoCTA4VMP8tighq7rmDv88jnAplkP",
+    type: "video",
+    brandEn: "Mazaq Al-Sukkariya",
+    brandAr: "مذاق السكرية",
+    subEn: "Brand Commercial Promo",
+    subAr: "برومو العلامة التجارية",
+    region: "KSA"
+  },
+  {
+    id: "1PB1v8Fq62dkGXk46A1expnbpEUg7kR3m",
+    type: "video",
+    brandEn: "Hulail Contracting",
+    brandAr: "هليل للمقاولات",
+    subEn: "Architectural Construction Film",
+    subAr: "فيلم مشاريع البناء والإنشاء",
+    region: "KWT · KSA"
+  },
+  {
+    id: "1GTU2Z3AttrVrghi-RUuh08jQVUWIWDmE",
+    type: "video",
+    brightBoost: true,
+    brandEn: "Al-Saif Fresh",
+    brandAr: "السيف",
+    subEn: "Fresh Market Commercial",
+    subAr: "إعلان المنتجات الطازجة",
+    region: "KWT · KSA"
+  },
+  {
+    id: "1wIEjSd1fCVTXvDicPkkZicyND-jVjs_W",
+    type: "video",
+    brightBoost: true,
+    brandEn: "Barq",
+    brandAr: "برق",
+    subEn: "Brand Story Reel",
+    subAr: "ريلز الحملة الإعلانية",
+    region: "KSA · KWT"
+  },
+  {
+    id: "1t_5Hlfsou7kxjiUxEd2eOWoMnEKYQBzA",
+    type: "video",
+    brandEn: "Luxury Spa",
+    brandAr: "سبا فاخر",
+    subEn: "Split-Screen Wellness Reel",
+    subAr: "ريلز العناية والاسترخاء",
+    region: "KWT · KSA"
+  }
+];
+
 /* ---------- Featured Editorial Showcase (Full Quality via Google Drive) ---------- */
 const FEATURED_EDITORIAL = [
   {
@@ -333,6 +402,139 @@ function observeReveals() {
   document.querySelectorAll('.rv, .line-rv, .mask-rv, h2.title, .lead, h1, .big').forEach(el => io.observe(el));
 }
 
+/* ---------- Render Latest Works Interactive Story Strip ---------- */
+let storiesPaused = false;
+let storiesAutoStarted = false;
+let storiesDragMoved = false;
+
+function renderLatestStories() {
+  const track = document.getElementById('storiesTrack');
+  if (!track) return;
+
+  const isAr = currentLang === 'ar';
+  const buildCard = (story, idx) => {
+    const brand = isAr ? story.brandAr : story.brandEn;
+    const sub = isAr ? story.subAr : story.subEn;
+    const isImg = story.type === 'image';
+    const badgeLbl = isImg ? (isAr ? 'تصميم' : 'DESIGN') : (isAr ? 'جديد' : 'REEL');
+    const thumb = getDriveThumbnail(story.id, "w800");
+    const icon = isImg ? '⤢' : '▶';
+
+    const imgClass = story.brightBoost ? ' class="bright-boost"' : '';
+
+    return `
+      <div class="story-card" data-cursor="${isImg ? 'link' : 'play'}" data-story-idx="${idx}" role="button" tabindex="0" aria-label="${brand}">
+        <div class="story-inner">
+          <img src="${thumb}" alt="${brand}"${imgClass} loading="lazy" referrerpolicy="no-referrer" draggable="false" />
+          <div class="story-shade"></div>
+          <div class="story-top">
+            <span class="story-pill ${isImg ? 'design' : ''}">${badgeLbl}</span>
+            <span class="story-reg">${story.region}</span>
+          </div>
+          <div class="story-play">${icon}</div>
+          <div class="story-foot">
+            <h3>${brand}</h3>
+            <span>${sub}</span>
+          </div>
+        </div>
+      </div>
+    `;
+  };
+
+  // Render twice for seamless infinite rotating strip
+  track.innerHTML =
+    LATEST_STORIES.map((s, i) => buildCard(s, i)).join('') +
+    LATEST_STORIES.map((s, i) => buildCard(s, i)).join('');
+
+  track.querySelectorAll('.story-card').forEach(card => {
+    card.addEventListener('click', () => {
+      if (storiesDragMoved) return;
+      const idx = parseInt(card.getAttribute('data-story-idx'), 10);
+      if (!isNaN(idx)) openStoryModal(idx);
+    });
+    card.addEventListener('keydown', e => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        const idx = parseInt(card.getAttribute('data-story-idx'), 10);
+        if (!isNaN(idx)) openStoryModal(idx);
+      }
+    });
+  });
+
+  bindCursorTargets();
+}
+
+function initStoriesCarousel() {
+  if (storiesAutoStarted) return;
+  storiesAutoStarted = true;
+
+  const rail = document.getElementById('storiesRail');
+  const prevBtn = document.getElementById('storyPrevBtn');
+  const nextBtn = document.getElementById('storyNextBtn');
+  if (!rail) return;
+
+  rail.addEventListener('mouseenter', () => { storiesPaused = true; });
+  rail.addEventListener('mouseleave', () => { storiesPaused = false; });
+  rail.addEventListener('touchstart', () => { storiesPaused = true; }, { passive: true });
+  rail.addEventListener('touchend', () => { setTimeout(() => { storiesPaused = false; }, 1600); }, { passive: true });
+
+  // Pointer drag support for desktop
+  let isDown = false, startX = 0, startScroll = 0;
+  rail.addEventListener('mousedown', e => {
+    isDown = true;
+    storiesDragMoved = false;
+    storiesPaused = true;
+    startX = e.pageX;
+    startScroll = rail.scrollLeft;
+  });
+  addEventListener('mousemove', e => {
+    if (!isDown) return;
+    const dx = e.pageX - startX;
+    if (Math.abs(dx) > 6) storiesDragMoved = true;
+    rail.scrollLeft = startScroll - dx;
+  });
+  addEventListener('mouseup', () => {
+    if (!isDown) return;
+    isDown = false;
+    setTimeout(() => { storiesDragMoved = false; }, 60);
+    storiesPaused = false;
+  });
+
+  // Manual prev/next arrows
+  const nudge = dir => {
+    storiesPaused = true;
+    const step = Math.min(rail.clientWidth * 0.65, 440);
+    rail.scrollBy({ left: dir * step, behavior: 'smooth' });
+    setTimeout(() => { storiesPaused = false; }, 1200);
+  };
+  if (prevBtn) prevBtn.addEventListener('click', () => nudge(-1));
+  if (nextBtn) nextBtn.addEventListener('click', () => nudge(1));
+
+  // Continuous smooth auto-rotation with seamless infinite wrap
+  if (!reduced) {
+    let lastTs = 0;
+    const speedPxPerSec = 42;
+    function tickRail(ts) {
+      if (!lastTs) lastTs = ts;
+      const dt = Math.min((ts - lastTs) / 1000, 0.05);
+      lastTs = ts;
+      const half = rail.scrollWidth / 2;
+      if (half > 0) {
+        if (!storiesPaused && !(modal && modal.classList.contains('open'))) {
+          rail.scrollLeft += speedPxPerSec * dt;
+        }
+        if (rail.scrollLeft >= half) {
+          rail.scrollLeft -= half;
+        } else if (rail.scrollLeft < 0) {
+          rail.scrollLeft += half;
+        }
+      }
+      requestAnimationFrame(tickRail);
+    }
+    requestAnimationFrame(tickRail);
+  }
+}
+
 /* ---------- Render Featured Editorial Projects (Full Quality via Google Drive) ---------- */
 function renderFeaturedEditorial() {
   const container = document.getElementById('featuredEditorialList');
@@ -494,14 +696,85 @@ function renderDesigns() {
   bindCursorTargets();
 }
 
-/* ---------- Lightbox Modal (Plays Google Drive Video or Opens Full-Res Design) ---------- */
+/* ---------- Lightbox Modal (Plays Google Drive Video, Full-Res Design, or Interactive Story Mode) ---------- */
 const modal = document.getElementById('videoModal');
 const modalIframe = document.getElementById('modalIframe');
 const modalImage = document.getElementById('modalImage');
 const mClose = document.getElementById('modalClose');
+const storyModalTop = document.getElementById('storyModalTop');
+const storyProgressRow = document.getElementById('storyProgressRow');
+const storyModalRegion = document.getElementById('storyModalRegion');
+const storyModalTitle = document.getElementById('storyModalTitle');
+const storyModalIdx = document.getElementById('storyModalIdx');
+const storyModalPrev = document.getElementById('storyModalPrev');
+const storyModalNext = document.getElementById('storyModalNext');
+
+let activeStoryIndex = -1;
+
+function resetStoryModalUI() {
+  activeStoryIndex = -1;
+  if (modal) modal.classList.remove('story-mode');
+  if (storyModalTop) storyModalTop.style.display = 'none';
+  if (storyModalPrev) storyModalPrev.style.display = 'none';
+  if (storyModalNext) storyModalNext.style.display = 'none';
+}
+
+function openStoryModal(idx) {
+  if (!modal || !LATEST_STORIES.length) return;
+  const total = LATEST_STORIES.length;
+  activeStoryIndex = ((idx % total) + total) % total;
+  const story = LATEST_STORIES[activeStoryIndex];
+  const isAr = currentLang === 'ar';
+  const brand = isAr ? story.brandAr : story.brandEn;
+  const sub = isAr ? story.subAr : story.subEn;
+
+  modal.classList.remove('wide-mode');
+  modal.classList.add('story-mode');
+
+  if (storyModalTop) storyModalTop.style.display = 'block';
+  if (storyModalPrev) storyModalPrev.style.display = 'grid';
+  if (storyModalNext) storyModalNext.style.display = 'grid';
+  if (storyModalRegion) storyModalRegion.textContent = story.region;
+  if (storyModalTitle) storyModalTitle.textContent = `${brand} — ${sub}`;
+  if (storyModalIdx) storyModalIdx.textContent = `${String(activeStoryIndex + 1).padStart(2, '0')} / ${String(total).padStart(2, '0')}`;
+
+  if (storyProgressRow) {
+    storyProgressRow.innerHTML = LATEST_STORIES.map((_, i) => {
+      const cls = i < activeStoryIndex ? 'done' : (i === activeStoryIndex ? 'active' : '');
+      return `<span class="story-progress-seg ${cls}" onclick="openStoryModal(${i})"></span>`;
+    }).join('');
+  }
+
+  if (story.type === 'image') {
+    modal.classList.add('img-mode');
+    if (modalIframe) {
+      modalIframe.src = '';
+      modalIframe.style.display = 'none';
+    }
+    if (modalImage) {
+      modalImage.style.display = 'block';
+      modalImage.alt = brand;
+      modalImage.src = getDriveThumbnail(story.id, "w1600");
+    }
+  } else {
+    modal.classList.remove('img-mode');
+    if (modalImage) {
+      modalImage.src = '';
+      modalImage.style.display = 'none';
+    }
+    if (modalIframe) {
+      modalIframe.style.display = 'block';
+      modalIframe.src = `https://drive.google.com/file/d/${story.id}/preview`;
+    }
+  }
+
+  modal.classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
 
 function openModal(driveId, isWide = false) {
   if (!modal || !modalIframe) return;
+  resetStoryModalUI();
   modal.classList.remove('img-mode');
   modal.classList.toggle('wide-mode', !!isWide);
   if (modalImage) {
@@ -516,6 +789,7 @@ function openModal(driveId, isWide = false) {
 
 function openImageModal(driveId, altTitle = '') {
   if (!modal || !modalImage) return;
+  resetStoryModalUI();
   modal.classList.remove('wide-mode');
   modal.classList.add('img-mode');
   if (modalIframe) {
@@ -531,6 +805,7 @@ function openImageModal(driveId, altTitle = '') {
 
 function closeModal() {
   if (!modal) return;
+  resetStoryModalUI();
   if (modalIframe) {
     modalIframe.src = '';
     modalIframe.style.display = 'none';
@@ -539,13 +814,20 @@ function closeModal() {
     modalImage.src = '';
     modalImage.style.display = 'none';
   }
-  modal.classList.remove('open', 'img-mode', 'wide-mode');
+  modal.classList.remove('open', 'img-mode', 'wide-mode', 'story-mode');
   document.body.style.overflow = '';
 }
 
 if (mClose) mClose.addEventListener('click', closeModal);
+if (storyModalPrev) storyModalPrev.addEventListener('click', () => { if (activeStoryIndex >= 0) openStoryModal(activeStoryIndex - 1); });
+if (storyModalNext) storyModalNext.addEventListener('click', () => { if (activeStoryIndex >= 0) openStoryModal(activeStoryIndex + 1); });
 if (modal) modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
-addEventListener('keydown', e => { if (e.key === 'Escape' && modal && modal.classList.contains('open')) closeModal(); });
+addEventListener('keydown', e => {
+  if (!modal || !modal.classList.contains('open')) return;
+  if (e.key === 'Escape') closeModal();
+  if (activeStoryIndex >= 0 && e.key === 'ArrowRight') openStoryModal(activeStoryIndex + 1);
+  if (activeStoryIndex >= 0 && e.key === 'ArrowLeft') openStoryModal(activeStoryIndex - 1);
+});
 
 const reelBtn = document.getElementById('reelBtn');
 if (reelBtn) {
@@ -577,6 +859,7 @@ document.querySelectorAll('[data-count]').forEach(el => sio.observe(el));
 /* ---------- Bilingual Support (EN / AR) ---------- */
 const I18N = {
   en: {
+    nav_latest: "Latest",
     nav_work: "Work",
     nav_vault: "Latest Videos",
     nav_designs: "Designs",
@@ -588,6 +871,19 @@ const I18N = {
     hero_sub: "AI Video Maker (2+ Years) & Senior Graphic Designer (3+ Years) crafting high-converting AI commercials, medical explainers, real estate films, and brand identities across Egypt, Saudi Arabia, and the UAE.",
     btn_view_work: "View Selected Work",
     btn_msg_whatsapp: "Message on WhatsApp",
+    partner_kicker: "Creative Partner · Script & Content",
+    partner_name: 'Rana <span class="b">Nasser</span>',
+    partner_role: "Content Creator & Scriptwriter",
+    partner_desc: "All commercial scripts, campaign concepts, ad hooks, and content strategy featured across this portfolio are written by <strong>Rana Nasser</strong>.",
+    partner_tag_1: "Scriptwriting",
+    partner_tag_2: "Content Creation",
+    partner_tag_3: "Ad Hooks",
+    partner_wa: "WhatsApp",
+    partner_gmail: "Gmail",
+    stories_badge: "Latest Works · Kuwait & Saudi Arabia",
+    stories_title: 'Latest <span class="b">Stories</span>',
+    stories_sub: "Tap any story to watch our newest productions from Kuwait and Saudi Arabia — hover to pause.",
+    stories_count: "07 New Releases",
     sec_01_eye: "01 — Selected Work",
     sec_01_title: 'Featured <span class="b">projects</span>',
     sec_vault_eye: "02 — Latest Curated Productions (Top 15)",
@@ -613,6 +909,7 @@ const I18N = {
     contact_sub: "AI commercial film, medical campaign, or full visual system — reach out directly via WhatsApp or Email."
   },
   ar: {
+    nav_latest: "أحدث الأعمال",
     nav_work: "أبرز الأعمال",
     nav_vault: "أحدث الفيديوهات",
     nav_designs: "التصميمات",
@@ -624,6 +921,19 @@ const I18N = {
     hero_sub: "صانع فيديوهات بالذكاء الاصطناعي (خبرة سنتين) ومصمم جرافيك أول (3+ سنوات) أقدم إعلانات سينمائية، وحملات طبية وعقارية وهويات بصرية في مصر والسعودية والإمارات.",
     btn_view_work: "استعراض الأعمال المختارة",
     btn_msg_whatsapp: "تواصل عبر واتساب",
+    partner_kicker: "شريكة الإبداع · المحتوى والسكريبت",
+    partner_name: 'رنا <span class="b">ناصر</span>',
+    partner_role: "صانعة محتوى وكاتبة سكريبتات",
+    partner_desc: "جميع أفكار المحتوى، والسكريبتات الإعلانية، والصياغة الإبداعية لكافة الأعمال والحملات في هذا المعرض مكتوبة بواسطة <strong>رنا ناصر</strong>.",
+    partner_tag_1: "كتابة السكريبت",
+    partner_tag_2: "صناعة المحتوى",
+    partner_tag_3: "هوكس إعلانية",
+    partner_wa: "واتساب",
+    partner_gmail: "جيميل",
+    stories_badge: "أحدث الأعمال · الكويت والسعودية",
+    stories_title: 'أحدث <span class="b">الأعمال</span>',
+    stories_sub: "اضغط على أي ستوري لمشاهدة أحدث أعمالنا من الكويت والسعودية — توقف مؤقتاً عند الوقوف بالماوس.",
+    stories_count: "07 أعمال جديدة",
     sec_01_eye: "01 — أعمال مختارة",
     sec_01_title: 'أبرز <span class="b">المشاريع</span>',
     sec_vault_eye: "02 — أحدث الأعمال المختارة فقط (أفضل 15 فيديو)",
@@ -672,6 +982,7 @@ function toggleLanguage() {
     }
   });
 
+  renderLatestStories();
   renderFeaturedEditorial();
   renderVault();
   renderDesignFilters();
@@ -680,6 +991,8 @@ function toggleLanguage() {
 
 /* ---------- Initialize ---------- */
 document.addEventListener('DOMContentLoaded', () => {
+  renderLatestStories();
+  initStoriesCarousel();
   renderFeaturedEditorial();
   renderVault();
   renderDesignFilters();
