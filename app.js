@@ -91,19 +91,6 @@ const FEATURED_EDITORIAL = [
   },
   {
     idx: "P—02",
-    id: "1K8AMm-S-ip3gCMKxK_nrnI71yBxDEAub",
-    customThumb: "before-after-thumb.jpg",
-    isWide: true,
-    title: "Before & After — Cinematic Reel Montage & Grading",
-    titleAr: "قبل وبعد — مونتاج وتلوين ومؤثرات الريلز الاحترافية",
-    desc: "A side-by-side transformation from raw, unedited camera footage into a high-retention final cut — featuring cinematic color grading, kinetic captions, custom motion graphics, and immersive sound design.",
-    descAr: "مقارنة حية (قبل وبعد) توضح تحويل التصوير الخام غير المعدل إلى ريلز سينمائي خاطف للانتباه — من خلال التلوين السينمائي، والكتابة المتحركة (Kinetic Captions)، والموشن جرافيك، والمؤثرات الصوتية.",
-    direction: "Direction — pacing, color grade, motion graphics & sound design.",
-    directionAr: "الإخراج — إيقاع المونتاج، التلوين السينمائي، الموشن جرافيك والمؤثرات الصوتية.",
-    tags: ["Reel Montage", "Color Grade + Motion", "EGY · KSA · UAE"]
-  },
-  {
-    idx: "P—03",
     id: "1kCFvNdgEC2WYJObdbv4EPuKlD9lx4wgP",
     title: "Safes Shop — 'The Tank' Commercial",
     titleAr: "Safes Shop لأنظمة الأمان — إعلان الدبابة",
@@ -114,7 +101,7 @@ const FEATURED_EDITORIAL = [
     tags: ["Commercial Brand", "AI VFX + Edit", "EGY"]
   },
   {
-    idx: "P—04",
+    idx: "P—03",
     id: "1TdHScd59dwK1RVxS8SHMfomEzWea7a9Y",
     title: "Bariatric Surgeon — Thyroid & Weight Campaign",
     titleAr: "جراحات السمنة — الغدة الدرقية والوزن",
@@ -125,7 +112,7 @@ const FEATURED_EDITORIAL = [
     tags: ["Medical & Bariatric", "AI Medical Film", "EGY · UAE"]
   },
   {
-    idx: "P—05",
+    idx: "P—04",
     id: "1U2Y2qQB2Ln7qKl28Y2gNNcvHu05_w5uY",
     title: "Tahakom Law Firm — Corporate AI Spot",
     titleAr: "تحاكم للمحاماة — إعلان رسمي بالذكاء الاصطناعي",
@@ -136,7 +123,7 @@ const FEATURED_EDITORIAL = [
     tags: ["Law & Corporate", "AI Brand Film", "KSA"]
   },
   {
-    idx: "P—06",
+    idx: "P—05",
     id: "1r4K9BH45_SmhOe7k0770JLml_O3Wk6LX",
     title: "Safes Shop — Security Spot",
     titleAr: "Safes Shop لأنظمة الأمان — إعلان الخزائن الذكية",
@@ -151,7 +138,7 @@ const FEATURED_EDITORIAL = [
 /* ---------- Latest 15 Curated Videos (Selected from 1000+ Projects) ---------- */
 const ALL_VIDEOS = [
   { id: "1CB0rZjYRNlVtHZxsf3E3qGWRc8wISz4s", title: "Ajwad Real Estate — National Day Film", titleAr: "أجود للعقارات — فيلم اليوم الوطني السعودي", folder: "أجود للعقارات", category: "realestate", region: "KSA" },
-  { id: "1K8AMm-S-ip3gCMKxK_nrnI71yBxDEAub", customThumb: "before-after-thumb.jpg", isWide: true, title: "Before & After — Cinematic Reel Montage", titleAr: "قبل وبعد — مونتاج وتلوين ريلز احترافي", folder: "Reel Montage", category: "commercial", region: "EGY · KSA · UAE" },
+  { id: "1g7YyZlvHBz3i0ZnW30OwRSXSpUrae4Nk", title: "V Cola — AI Commercial Campaign", titleAr: "إعلان V Cola بالذكاء الاصطناعي", folder: "V Cola", category: "commercial", region: "EGY · KSA" },
   { id: "1U2Y2qQB2Ln7qKl28Y2gNNcvHu05_w5uY", title: "Tahakom Law Firm — Corporate AI Spot", titleAr: "تحاكم للمحاماة — إعلان رسمي بالذكاء الاصطناعي", folder: "تحاكم للمحاماة", category: "legal", region: "KSA" },
   { id: "1Q8rFkpYcS-BHZW4JH-j9s7QL-nKrvx0w", title: "Tahakom Law Firm — National Day Film", titleAr: "تحاكم للمحاماة — فيلم اليوم الوطني", folder: "تحاكم للمحاماة", category: "legal", region: "KSA" },
   { id: "1kCFvNdgEC2WYJObdbv4EPuKlD9lx4wgP", title: "Safes Shop — The Tank Safe Ad", titleAr: "Safes Shop لأنظمة الأمان — إعلان الدبابة", folder: "Safes Shop", category: "commercial", region: "EGY" },
