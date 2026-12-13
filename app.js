@@ -10,6 +10,47 @@ const fine = matchMedia('(hover:hover) and (pointer:fine)').matches;
 /* ---------- Latest Works Stories (Kuwait & Saudi Arabia — Interactive Rotating Strip) ---------- */
 const LATEST_STORIES = [
   {
+    id: "1clWb2B9Ou6dZdnVoLkslgRWj6s2QenTG",
+    customThumb: "althenayan-thumb.jpg",
+    type: "video",
+    spotlight: true,
+    brandEn: "Althenayan Honey",
+    brandAr: "مناحل الثنيان",
+    subEn: "New Year Campaign Film",
+    subAr: "فيلم حملة رأس السنة 2027",
+    region: "KWT"
+  },
+  {
+    id: "165bFdvnnxdXZFh3_ixz85rsvgqq-8vU-",
+    type: "image",
+    spotlight: true,
+    brandEn: "Althenayan Honey — 01",
+    brandAr: "مناحل الثنيان — 1",
+    subEn: "Winter Warmth Honey Ad",
+    subAr: "تصميم دفا الشتا 2027",
+    region: "KWT"
+  },
+  {
+    id: "1O71Pg3oO_lZXPfLndojMSXmYz6Mb2K3R",
+    type: "image",
+    spotlight: true,
+    brandEn: "Althenayan Honey — 02",
+    brandAr: "مناحل الثنيان — 2",
+    subEn: "White Honey Gift Campaign",
+    subAr: "تصميم هدية رأس السنة",
+    region: "KWT"
+  },
+  {
+    id: "1ravGRm5bVwa0hUH1sXbaLoMCnsHbvWw6",
+    type: "image",
+    spotlight: true,
+    brandEn: "Althenayan Honey — 03",
+    brandAr: "مناحل الثنيان — 3",
+    subEn: "Manuka & Special Blends",
+    subAr: "تصميم خلطات الثنيان الخاصة",
+    region: "KWT"
+  },
+  {
     id: "1muvxClsajG2wVyvStjkj7dx6uy5hekMM",
     type: "video",
     brandEn: "Turbo Automotive",
@@ -412,14 +453,18 @@ function renderLatestStories() {
     const brand = isAr ? story.brandAr : story.brandEn;
     const sub = isAr ? story.subAr : story.subEn;
     const isImg = story.type === 'image';
-    const badgeLbl = isImg ? (isAr ? 'تصميم' : 'DESIGN') : (isAr ? 'جديد' : 'REEL');
-    const thumb = getDriveThumbnail(story.id, "w800");
+    const isSpotlight = !!story.spotlight;
+    const badgeLbl = isSpotlight
+      ? (isImg ? (isAr ? '★ تصميم مميز' : '★ DESIGN') : (isAr ? '★ فيديو مميز' : '★ REEL'))
+      : (isImg ? (isAr ? 'تصميم' : 'DESIGN') : (isAr ? 'جديد' : 'REEL'));
+    const thumb = story.customThumb || getDriveThumbnail(story.id, "w800");
     const icon = isImg ? '⤢' : '▶';
 
     const imgClass = story.brightBoost ? ' class="bright-boost"' : '';
+    const cardClass = isSpotlight ? 'story-card spotlight' : 'story-card';
 
     return `
-      <div class="story-card" data-cursor="${isImg ? 'link' : 'play'}" data-story-idx="${idx}" role="button" tabindex="0" aria-label="${brand}">
+      <div class="${cardClass}" data-cursor="${isImg ? 'link' : 'play'}" data-story-idx="${idx}" role="button" tabindex="0" aria-label="${brand}">
         <div class="story-inner">
           <img src="${thumb}" alt="${brand}"${imgClass} loading="lazy" referrerpolicy="no-referrer" draggable="false" />
           <div class="story-shade"></div>
@@ -879,7 +924,7 @@ const I18N = {
     stories_badge: "Latest Works · Kuwait & Saudi Arabia",
     stories_title: 'Latest <span class="b">Stories</span>',
     stories_sub: "Tap any story to watch our newest productions from Kuwait and Saudi Arabia — hover to pause.",
-    stories_count: "08 New Releases",
+    stories_count: "12 New Releases",
     sec_01_eye: "01 — Selected Work",
     sec_01_title: 'Featured <span class="b">projects</span>',
     sec_vault_eye: "02 — Latest Curated Productions (Top 15)",
@@ -929,7 +974,7 @@ const I18N = {
     stories_badge: "أحدث الأعمال · الكويت والسعودية",
     stories_title: 'أحدث <span class="b">الأعمال</span>',
     stories_sub: "اضغط على أي ستوري لمشاهدة أحدث أعمالنا من الكويت والسعودية — توقف مؤقتاً عند الوقوف بالماوس.",
-    stories_count: "08 أعمال جديدة",
+    stories_count: "12 عمل جديد",
     sec_01_eye: "01 — أعمال مختارة",
     sec_01_title: 'أبرز <span class="b">المشاريع</span>',
     sec_vault_eye: "02 — أحدث الأعمال المختارة فقط (أفضل 15 فيديو)",

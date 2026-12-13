@@ -959,6 +959,36 @@ h1 .b {
   box-shadow: 0 22px 48px rgba(0, 0, 0, .6), 0 0 28px rgba(61, 91, 255, .36);
 }
 
+/* Spotlight Highlight for Althenayan Honey (Golden Honey Glow + Elevated Presence) */
+.story-card.spotlight {
+  width: clamp(178px, 17.5vw, 228px);
+  padding: 3.5px;
+  background: linear-gradient(135deg, #FFD36E 0%, #F4A922 45%, #FFE7A3 75%, #C97D0C 100%);
+  box-shadow: 0 18px 42px rgba(0, 0, 0, .58), 0 0 26px rgba(244, 169, 34, .34);
+}
+
+.story-card.spotlight:hover {
+  transform: translateY(-9px) scale(1.035);
+  box-shadow: 0 26px 56px rgba(0, 0, 0, .68), 0 0 38px rgba(255, 211, 110, .52);
+}
+
+.story-card.spotlight .story-pill {
+  background: linear-gradient(135deg, #F4A922, #D88409);
+  border: 1px solid rgba(255, 231, 163, .65);
+  color: #0A0B0E;
+  font-weight: 600;
+}
+
+.story-card.spotlight .story-play {
+  border-color: rgba(255, 211, 110, .6);
+}
+
+.story-card.spotlight:hover .story-play {
+  background: #F4A922;
+  border-color: #FFD36E;
+  color: #0A0B0E;
+}
+
 .story-inner {
   position: relative;
   width: 100%;
