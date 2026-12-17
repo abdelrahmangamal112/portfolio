@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#141824"/>
+      <stop offset="100%" stop-color="#07080B"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6B83FF"/>
+      <stop offset="100%" stop-color="#3D5BFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#bg)"/>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="none" stroke="url(#accent)" stroke-width="2.5" stroke-opacity="0.85"/>
+  <!-- Minimalist AG Monogram + Director Spark -->
+  <path d="M16 44 L24.5 20 L29 20 L37.5 44 M19.5 36.5 H34" fill="none" stroke="#E9EBF2" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M49 25 C47.2 21.8 43.8 20 40.2 20.5 C35.2 21.2 32.5 25.8 32.5 32 C32.5 38.6 35.8 43.5 41.8 43.5 C46.4 43.5 49.5 40.4 49.5 35.5 V33 H42.5" fill="none" stroke="url(#accent)" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="50" cy="14" r="3" fill="#3D5BFF"/>
+</svg>
