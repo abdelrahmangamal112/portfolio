@@ -51,6 +51,16 @@ const LATEST_STORIES = [
     region: "KWT"
   },
   {
+    id: "1w0e1klg1UqER1I8RR_MtRddz7Li8csGb",
+    type: "video",
+    brandTheme: "lourvin",
+    brandEn: "LOURVIN Parfums",
+    brandAr: "عطور لورفين",
+    subEn: "The Essence Unveiled Reel",
+    subAr: "ريلز الكشف عن العطر",
+    region: "EGY · KSA"
+  },
+  {
     id: "1muvxClsajG2wVyvStjkj7dx6uy5hekMM",
     type: "video",
     brandEn: "Turbo Automotive",
@@ -185,31 +195,110 @@ const FEATURED_EDITORIAL = [
   }
 ];
 
-/* ---------- Latest 15 Curated Videos (Selected from 1000+ Projects) ---------- */
-const ALL_VIDEOS = [
-  { id: "1CB0rZjYRNlVtHZxsf3E3qGWRc8wISz4s", title: "Ajwad Real Estate — National Day Film", titleAr: "أجود للعقارات — فيلم اليوم الوطني السعودي", folder: "أجود للعقارات", category: "realestate", region: "KSA" },
-  { id: "1g7YyZlvHBz3i0ZnW30OwRSXSpUrae4Nk", title: "V Cola — AI Commercial Campaign", titleAr: "إعلان V Cola بالذكاء الاصطناعي", folder: "V Cola", category: "commercial", region: "EGY · KSA" },
-  { id: "1U2Y2qQB2Ln7qKl28Y2gNNcvHu05_w5uY", title: "Tahakom Law Firm — Corporate AI Spot", titleAr: "تحاكم للمحاماة — إعلان رسمي بالذكاء الاصطناعي", folder: "تحاكم للمحاماة", category: "legal", region: "KSA" },
-  { id: "1Q8rFkpYcS-BHZW4JH-j9s7QL-nKrvx0w", title: "Tahakom Law Firm — National Day Film", titleAr: "تحاكم للمحاماة — فيلم اليوم الوطني", folder: "تحاكم للمحاماة", category: "legal", region: "KSA" },
-  { id: "1kCFvNdgEC2WYJObdbv4EPuKlD9lx4wgP", title: "Safes Shop — The Tank Safe Ad", titleAr: "Safes Shop لأنظمة الأمان — إعلان الدبابة", folder: "Safes Shop", category: "commercial", region: "EGY" },
-  { id: "1r4K9BH45_SmhOe7k0770JLml_O3Wk6LX", title: "Safes Shop — Security Spot", titleAr: "إعلان Safes Shop للخزائن الذكية", folder: "Safes Shop", category: "commercial", region: "EGY" },
-  { id: "1UFXQnRDYMVfhK6kH_uyAA3gmzqwzgEPC", title: "Safes Shop — Showroom Campaign", titleAr: "Safes Shop لأنظمة الأمان — إعلان المعرض", folder: "Safes Shop", category: "commercial", region: "EGY" },
-  { id: "11QqrgrHgqimn_tMWLgWBTV7FGoNx5Odr", title: "ARC Developments — Real Estate Promo", titleAr: "شركة ARC للتطوير العقاري", folder: "ARC Developments", category: "realestate", region: "EGY · UAE" },
-  { id: "1eVJlullCdPUgiwizFqkUe8vuD2vMHihp", title: "Diamond — Luxury Brand Campaign", titleAr: "حملة Diamond التجارية", folder: "Diamond", category: "commercial", region: "KSA · UAE" },
-  { id: "1TdHScd59dwK1RVxS8SHMfomEzWea7a9Y", title: "Bariatric Surgeon — Thyroid & Weight", titleAr: "جراحات السمنة — الغدة الدرقية والوزن", folder: "Bariatric Surgeon", category: "medical", region: "EGY · UAE" },
-  { id: "1jjwSzx0RlpqjmnAm-Ju0mS1KpSbAZpPZ", title: "Bariatric Surgeon — Patient Journey", titleAr: "جراحات السمنة — رحلة وتجربة المريض", folder: "Bariatric Surgeon", category: "medical", region: "EGY · UAE" },
-  { id: "1oIw_fjLv2G2D9vJhZJ1UnMr2dVsZVNpF", title: "Dental Aesthetics — Hollywood Veneers", titleAr: "طب الأسنان التجميلي — الفينير", folder: "Dentist", category: "medical", region: "EGY · UAE" },
-  { id: "1e2PrwIP3y7lN6ommKXT8EzcRcpnDO-Pe", title: "Vascular Surgeon — Laser Treatment", titleAr: "جراحة الأوعية الدموية — العلاج بالليزر", folder: "Vascular Surgeon", category: "medical", region: "EGY · UAE" },
-  { id: "1yQhiv3FpOpDlUrV47YRg8hVS_ZI4F1Xs", title: "Global Scan Radiology — Heart Diagnostics", titleAr: "جلوبال سكان للأشعة — فحوصات القلب", folder: "جلوبال سكان", category: "medical", region: "EGY" },
-  { id: "1mzeavIw0DGJWLWaDXDA_6uP98KG8FO_5", title: "Teama Lab — Medical Diagnostics Ad", titleAr: "معامل طعيمة — إعلان التحاليل الطبية", folder: "Teama Lab", category: "medical", region: "EGY" }
+/* ---------- LOURVIN Haute Parfumerie — Complete Brand Identity & AI Films ---------- */
+const LOURVIN_FILMS = [
+  {
+    id: "1w0e1klg1UqER1I8RR_MtRddz7Li8csGb",
+    tagEn: "AI Commercial Film · 01",
+    tagAr: "فيلم إعلاني بالـ AI · 01",
+    titleEn: "LOURVIN — The Essence Unveiled",
+    titleAr: "لورفين — الكشف عن العطر",
+    subEn: "Macro bottle direction, tactile wood & burgundy glass lighting.",
+    subAr: "إخراج سينمائي لتفاصيل الزجاجة والغطاء الخشبي والإضاءة الفاخرة."
+  },
+  {
+    id: "1UV6tCHtZyZAkzo45LTV8C0LLnYsB8byO",
+    tagEn: "AI Commercial Film · 02",
+    tagAr: "فيلم إعلاني بالـ AI · 02",
+    titleEn: "LOURVIN Paris — Signature Edition",
+    titleAr: "لورفين باريس — الإصدار الفاخر",
+    subEn: "Atmospheric candlelight mood and luxury fragrance storytelling.",
+    subAr: "أجواء شاعرية على ضوء الشموع تبرز فخامة الهوية العطرية."
+  }
 ];
 
-const CATEGORY_LABELS = {
-  medical: { en: "Medical & Healthcare", ar: "القطاع الطبي" },
-  commercial: { en: "Commercial & Brands", ar: "إعلانات تجارية" },
-  realestate: { en: "Real Estate", ar: "التطوير العقاري" },
-  legal: { en: "Law & Education", ar: "محاماة وتعليم" }
-};
+const LOURVIN_IDENTITY_ASSETS = [
+  {
+    id: "1PcC0szmqkBzCIgcRCF4EaW8CT3PTiXDN",
+    span: "wide",
+    catEn: "Packaging & Unboxing",
+    catAr: "التغليف وتجربة الفتح",
+    titleEn: "Complete Luxury Suite",
+    titleAr: "طقم التغليف الفاخر المتكامل"
+  },
+  {
+    id: "1RMZ2ZYZrtBNbw02kSHeSfZjXsW6fWvTV",
+    span: "std",
+    catEn: "3D Product Mockup",
+    catAr: "موكاب الزجاجة والعلبة",
+    titleEn: "Bottle & Rigid Box",
+    titleAr: "الزجاجة والعلبة الملكية"
+  },
+  {
+    id: "1XQYz8jM6jbVT0U30PXWWZHnBEH4-fZy_",
+    span: "std",
+    catEn: "Bottle Detail",
+    catAr: "تفاصيل الزجاجة",
+    titleEn: "Extrait 100ml Closeup",
+    titleAr: "لقطة مقربة للعطر 100 مل"
+  },
+  {
+    id: "1k1VFjod42bpY7T0eVTyKXvH_Rj1-f9Wn",
+    span: "std",
+    catEn: "Logo Architecture",
+    catAr: "الشعار الرسمي",
+    titleEn: "Primary Crest & Wordmark",
+    titleAr: "الشعار الملكي والخط الرسمي"
+  },
+  {
+    id: "17Oaqx2DcjflwAciFRVaKq30jI7QkYWsO",
+    span: "std",
+    catEn: "Monogram System",
+    catAr: "المونوجرام",
+    titleEn: "LV Royal Monogram",
+    titleAr: "شعار LV الملكي المختصر"
+  },
+  {
+    id: "11AzzQHjXYCQjk5w_KZKuap1F_q__HtwX",
+    span: "std",
+    catEn: "Stationery",
+    catAr: "المطبوعات الورقية",
+    titleEn: "Bilingual Thank You Card",
+    titleAr: "كارت الشكر باللغتين"
+  },
+  {
+    id: "1SjgcrTJBQalfwpfjbRYYW3jf2NNV58HK",
+    span: "std",
+    catEn: "Print Collateral",
+    catAr: "كروت العمل",
+    titleEn: "Business Card — Front",
+    titleAr: "كارت العمل — الوجه الأمامي"
+  },
+  {
+    id: "1JI7qAWrZ4O3aiKy-IY6qan461LMmhIRL",
+    span: "std",
+    catEn: "Print Collateral",
+    catAr: "كروت العمل",
+    titleEn: "Business Card — Back",
+    titleAr: "كارت العمل — الوجه الخلفي"
+  },
+  {
+    id: "1zkauQRX69aLuc7haMVvgMNol2uRDQHid",
+    span: "std",
+    catEn: "Packaging Print",
+    catAr: "مغلف الشكر",
+    titleEn: "C5 Burgundy Envelope",
+    titleAr: "مغلف العطر الفاخر C5"
+  },
+  {
+    id: "1-S8nUrer0D45FyOaAOKwPaPTYmfnZav-",
+    span: "wide",
+    catEn: "Social Media Kit",
+    catAr: "هوية السوشيال ميديا",
+    titleEn: "Official Brand Cover Banner",
+    titleAr: "بنر الغلاف الرسمي للعلامة"
+  }
+];
 
 /* ---------- Curated Graphic Designs (Medical Clients First + Suhail & Safes Shop) ---------- */
 const DESIGN_CLIENTS = [
@@ -461,7 +550,11 @@ function renderLatestStories() {
     const icon = isImg ? '⤢' : '▶';
 
     const imgClass = story.brightBoost ? ' class="bright-boost"' : '';
-    const cardClass = isSpotlight ? 'story-card spotlight' : 'story-card';
+    const cardClass = [
+      'story-card',
+      isSpotlight ? 'spotlight' : '',
+      story.brandTheme ? `${story.brandTheme}-theme` : ''
+    ].filter(Boolean).join(' ');
 
     return `
       <div class="${cardClass}" data-cursor="${isImg ? 'link' : 'play'}" data-story-idx="${idx}" role="button" tabindex="0" aria-label="${brand}">
@@ -615,46 +708,64 @@ function renderFeaturedEditorial() {
   bindCursorTargets();
 }
 
-/* ---------- Render Full Archive Vault (Clean Titles, Full Drive Quality) ---------- */
-function renderVault() {
-  const container = document.getElementById('vaultGrid');
+/* ---------- Render LOURVIN Haute Parfumerie Brand Identity & 2 AI Films ---------- */
+function renderLourvinShowcase() {
+  const container = document.getElementById('lourvinShowcase');
   if (!container) return;
 
-  const filtered = ALL_VIDEOS.filter(v => {
-    const matchesCat = activeCategory === 'all' || v.category === activeCategory;
-    const q = searchQuery.trim().toLowerCase();
-    const matchesSearch = !q ||
-      v.title.toLowerCase().includes(q) ||
-      v.titleAr.toLowerCase().includes(q) ||
-      (v.folder && v.folder.toLowerCase().includes(q));
-    return matchesCat && matchesSearch;
-  });
+  const isAr = currentLang === 'ar';
+  const filmsHeading = isAr ? 'الأفلام الإعلانية بالذكاء الاصطناعي (2 فيديوهات)' : 'AI Commercial Films (02)';
+  const identityHeading = isAr ? 'نظام الهوية البصرية والتغليف والمطبوعات الكامل' : 'Complete Visual Identity, Packaging & Print System';
 
-  container.innerHTML = filtered.map(item => {
-    const title = currentLang === 'ar' ? item.titleAr : item.title;
-    const catInfo = CATEGORY_LABELS[item.category] || CATEGORY_LABELS.commercial;
-    const catLabel = currentLang === 'ar' ? catInfo.ar : catInfo.en;
-    const thumb = item.customThumb || getDriveThumbnail(item.id, "w800");
-    const wideAttr = item.isWide ? 'true' : 'false';
-
+  const filmsHtml = LOURVIN_FILMS.map(f => {
+    const tag = isAr ? f.tagAr : f.tagEn;
+    const title = isAr ? f.titleAr : f.titleEn;
+    const sub = isAr ? f.subAr : f.subEn;
+    const thumb = getDriveThumbnail(f.id, "w800");
     return `
-      <div class="v-card rv" data-cursor="play" onclick="openModal('${item.id}', ${wideAttr})">
-        <div class="v-thumb">
+      <div class="lourvin-film-card rv" data-cursor="play" onclick="openModal('${f.id}')">
+        <div class="lourvin-film-thumb">
           <img src="${thumb}" alt="${title}" loading="lazy" referrerpolicy="no-referrer" />
-          <div class="v-shade"></div>
-          <div class="v-top">
-            <span class="v-badge">${item.folder || 'Archive'}</span>
-            <span class="v-region">${item.region}</span>
-          </div>
-          <div class="v-play">▶</div>
+          <div class="lourvin-film-shade"></div>
+          <span class="lourvin-film-tag mono">${tag}</span>
+          <div class="lourvin-film-play">▶</div>
         </div>
-        <div class="v-body">
-          <span class="v-cat">${catLabel}</span>
-          <h4>${title}</h4>
+        <div class="lourvin-film-body">
+          <h3>${title}</h3>
+          <p>${sub}</p>
         </div>
       </div>
     `;
   }).join('');
+
+  const assetsHtml = LOURVIN_IDENTITY_ASSETS.map(a => {
+    const cat = isAr ? a.catAr : a.catEn;
+    const title = isAr ? a.titleAr : a.titleEn;
+    const thumb = getDriveThumbnail(a.id, "w1200");
+    return `
+      <div class="lourvin-asset-card ${a.span === 'wide' ? 'wide' : ''} rv" data-cursor="link" onclick="openImageModal('${a.id}', '${title.replace(/'/g, "\\'")}')">
+        <img src="${thumb}" alt="${title}" loading="lazy" referrerpolicy="no-referrer" />
+        <div class="lourvin-asset-overlay">
+          <span class="lourvin-asset-cat mono">${cat}</span>
+          <div class="lourvin-asset-foot">
+            <h4>${title}</h4>
+            <span class="lourvin-asset-zoom">⤢</span>
+          </div>
+        </div>
+      </div>
+    `;
+  }).join('');
+
+  container.innerHTML = `
+    <div class="lourvin-subblock">
+      <div class="lourvin-subhead mono">${filmsHeading}</div>
+      <div class="lourvin-films-grid">${filmsHtml}</div>
+    </div>
+    <div class="lourvin-subblock">
+      <div class="lourvin-subhead mono">${identityHeading}</div>
+      <div class="lourvin-identity-grid">${assetsHtml}</div>
+    </div>
+  `;
 
   observeReveals();
   bindCursorTargets();
@@ -902,7 +1013,7 @@ const I18N = {
   en: {
     nav_latest: "Latest",
     nav_work: "Work",
-    nav_vault: "Latest Videos",
+    nav_lourvin: "Lourvin",
     nav_designs: "Designs",
     nav_about: "About",
     nav_expertise: "Expertise",
@@ -924,13 +1035,14 @@ const I18N = {
     stories_badge: "Latest Works · Kuwait & Saudi Arabia",
     stories_title: 'Latest <span class="b">Stories</span>',
     stories_sub: "Tap any story to watch our newest productions from Kuwait and Saudi Arabia — hover to pause.",
-    stories_count: "12 New Releases",
+    stories_count: "13 New Releases",
     sec_01_eye: "01 — Selected Work",
     sec_01_title: 'Featured <span class="b">projects</span>',
-    sec_vault_eye: "02 — Latest Curated Productions (Top 15)",
-    sec_vault_title: 'Latest <span class="b">AI Videos</span>',
-    sec_vault_note: "Showing our latest 15 featured productions only — a curated selection from 1000+ delivered projects.",
-    filter_all: "All",
+    sec_lourvin_eye: "02 — Complete Brand Identity Case Study",
+    lourvin_kicker: "Haute Parfumerie · Full Visual Identity & AI Films",
+    sec_lourvin_title: 'LOURVIN <span class="b">Identity</span>',
+    lourvin_desc: "A complete luxury perfume brand system crafted from scratch — spanning crest & monogram design, deep burgundy & cream color architecture, 3D bottle & packaging mockups, print-ready stationery, social media kit, and two cinematic AI commercial films.",
+    lourvin_btn_pdf: "View Brand Guidelines PDF",
     sec_designs_eye: "03 — Graphic Design & Visual Identity (Latest Works)",
     sec_designs_title: 'Latest Brand <span class="b">Campaigns</span>',
     sec_designs_note: "Featuring our latest visual identity and social media campaigns only — selected from 1000+ delivered brand projects.",
@@ -952,7 +1064,7 @@ const I18N = {
   ar: {
     nav_latest: "أحدث الأعمال",
     nav_work: "أبرز الأعمال",
-    nav_vault: "أحدث الفيديوهات",
+    nav_lourvin: "براند لورفين",
     nav_designs: "التصميمات",
     nav_about: "عني",
     nav_expertise: "الخبرات والأدوات",
@@ -974,13 +1086,14 @@ const I18N = {
     stories_badge: "أحدث الأعمال · الكويت والسعودية",
     stories_title: 'أحدث <span class="b">الأعمال</span>',
     stories_sub: "اضغط على أي ستوري لمشاهدة أحدث أعمالنا من الكويت والسعودية — توقف مؤقتاً عند الوقوف بالماوس.",
-    stories_count: "12 عمل جديد",
+    stories_count: "13 عمل جديد",
     sec_01_eye: "01 — أعمال مختارة",
     sec_01_title: 'أبرز <span class="b">المشاريع</span>',
-    sec_vault_eye: "02 — أحدث الأعمال المختارة فقط (أفضل 15 فيديو)",
-    sec_vault_title: 'أحدث فيديوهات <span class="b">الـ AI</span>',
-    sec_vault_note: "هذه مجموعة مختارة لأحدث وأفضل 15 فيديو فقط — من أصل أكثر من +1000 مشروع تم تنفيذه.",
-    filter_all: "الكل",
+    sec_lourvin_eye: "02 — دراسة حالة هوية براند متكاملة",
+    lourvin_kicker: "عطور فاخرة · هوية بصرية متكاملة وأفلام بالذكاء الاصطناعي",
+    sec_lourvin_title: 'هوية <span class="b">لورفين LOURVIN</span>',
+    lourvin_desc: "تصميم وبناء هوية بصرية متكاملة لعلامة عطور فاخرة من الصفر — تشمل الشعار الملكي والمونوجرام، نظام الألوان العنابي والكريمي، تصميم العبوات والزجاجة، المطبوعات الورقية، باقة السوشيال ميديا، بالإضافة إلى فيلمين إعلانيين بالذكاء الاصطناعي.",
+    lourvin_btn_pdf: "عرض دليل الهوية الكامل PDF",
     sec_designs_eye: "03 — التصميم الجرافيكي والهوية البصرية (أحدث الأعمال)",
     sec_designs_title: 'أحدث حملات <span class="b">التصميمات</span>',
     sec_designs_note: "يعرض هذا القسم أحدث أعمال التصميمات والهويات البصرية فقط — مختارة من أصل أكثر من +1000 مشروع.",
@@ -1025,7 +1138,7 @@ function toggleLanguage() {
 
   renderLatestStories();
   renderFeaturedEditorial();
-  renderVault();
+  renderLourvinShowcase();
   renderDesignFilters();
   renderDesigns();
 }
@@ -1035,31 +1148,12 @@ document.addEventListener('DOMContentLoaded', () => {
   renderLatestStories();
   initStoriesCarousel();
   renderFeaturedEditorial();
-  renderVault();
+  renderLourvinShowcase();
   renderDesignFilters();
   renderDesigns();
   observeReveals();
   bindCursorTargets();
   bindMagnetic();
-
-  // Video Filter pills
-  document.querySelectorAll('#categoryFilters .filter-pill').forEach(btn => {
-    btn.addEventListener('click', () => {
-      document.querySelectorAll('#categoryFilters .filter-pill').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      activeCategory = btn.getAttribute('data-filter') || 'all';
-      renderVault();
-    });
-  });
-
-  // Search input
-  const searchInput = document.getElementById('searchInput');
-  if (searchInput) {
-    searchInput.addEventListener('input', e => {
-      searchQuery = e.target.value;
-      renderVault();
-    });
-  }
 
   // Language toggle
   const langToggle = document.getElementById('langToggle');

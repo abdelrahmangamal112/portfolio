@@ -989,6 +989,34 @@ h1 .b {
   color: #0A0B0E;
 }
 
+/* LOURVIN Brand Frame in Stories (Deep Burgundy + Champagne Cream) */
+.story-card.lourvin-theme {
+  padding: 3.5px;
+  background: linear-gradient(135deg, #8F1D32 0%, #E3C29D 42%, #4A0E17 75%, #C99E72 100%);
+  box-shadow: 0 18px 42px rgba(0, 0, 0, .58), 0 0 26px rgba(143, 29, 50, .42);
+}
+
+.story-card.lourvin-theme:hover {
+  transform: translateY(-9px) scale(1.03);
+  box-shadow: 0 26px 56px rgba(0, 0, 0, .68), 0 0 38px rgba(227, 194, 157, .42);
+}
+
+.story-card.lourvin-theme .story-pill {
+  background: linear-gradient(135deg, #7A182A, #4A0E17);
+  border: 1px solid rgba(227, 194, 157, .55);
+  color: #F5EFE6;
+}
+
+.story-card.lourvin-theme .story-play {
+  border-color: rgba(227, 194, 157, .55);
+}
+
+.story-card.lourvin-theme:hover .story-play {
+  background: #7A182A;
+  border-color: #E3C29D;
+  color: #F5EFE6;
+}
+
 .story-inner {
   position: relative;
   width: 100%;
@@ -2245,6 +2273,339 @@ html[dir="rtl"] .partner-btn,
 html[dir="rtl"] .story-pill {
   letter-spacing: 0;
   text-transform: none;
+}
+
+/* ---------- LOURVIN Haute Parfumerie — Complete Brand Identity Case Study ---------- */
+.lourvin-hero-card {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(26px, 4vw, 52px);
+  border-radius: 26px;
+  background:
+    radial-gradient(85% 60% at 88% 0%, rgba(122, 24, 42, .26), transparent 65%),
+    linear-gradient(165deg, rgba(20, 16, 20, .92), rgba(10, 11, 14, .96));
+  border: 1px solid rgba(212, 165, 116, .22);
+  box-shadow: inset 0 1px 0 rgba(245, 239, 230, .08), 0 32px 80px rgba(0, 0, 0, .52);
+}
+
+.lourvin-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 28px;
+  padding-bottom: clamp(26px, 4vw, 40px);
+  border-bottom: 1px solid rgba(245, 239, 230, .1);
+}
+
+.lourvin-title-wrap {
+  max-width: 680px;
+}
+
+.lourvin-kicker {
+  display: inline-block;
+  color: #E3C29D;
+  font-size: .64rem;
+  letter-spacing: .16em;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: rgba(122, 24, 42, .32);
+  border: 1px solid rgba(227, 194, 157, .3);
+}
+
+.lourvin-hero-card h2.title .b {
+  color: #E3C29D;
+}
+
+.lourvin-desc {
+  margin-top: 16px;
+  color: #C9C3BE;
+  font-size: clamp(.94rem, 1.25vw, 1.04rem);
+  line-height: 1.72;
+}
+
+.lourvin-meta-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 18px;
+}
+
+.lourvin-swatches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.lourvin-swatches .swatch {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px 6px 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, .035);
+  border: 1px solid rgba(255, 255, 255, .09);
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: .62rem;
+  color: #E9EBF2;
+}
+
+.lourvin-swatches .swatch i {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, .28);
+  display: block;
+}
+
+.lourvin-subblock {
+  margin-top: clamp(28px, 4vw, 44px);
+}
+
+.lourvin-subhead {
+  color: #E3C29D;
+  font-size: .66rem;
+  letter-spacing: .16em;
+  margin-bottom: 18px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.lourvin-subhead::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: rgba(245, 239, 230, .1);
+}
+
+/* 2 AI Commercial Films */
+.lourvin-films-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: clamp(18px, 2.5vw, 28px);
+}
+
+.lourvin-film-card {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  gap: 20px;
+  align-items: center;
+  padding: 14px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, .025);
+  border: 1px solid rgba(245, 239, 230, .1);
+  cursor: pointer;
+  transition: transform .4s var(--ease-out), border-color .4s, box-shadow .4s;
+}
+
+.lourvin-film-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(227, 194, 157, .5);
+  box-shadow: 0 20px 44px rgba(0, 0, 0, .45);
+}
+
+.lourvin-film-thumb {
+  position: relative;
+  aspect-ratio: 9 / 14;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #0B0A0C;
+}
+
+.lourvin-film-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .7s var(--ease-out);
+}
+
+.lourvin-film-card:hover .lourvin-film-thumb img {
+  transform: scale(1.06);
+}
+
+.lourvin-film-shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(10, 8, 10, .75), transparent 55%);
+}
+
+.lourvin-film-tag {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  font-size: .52rem;
+  letter-spacing: .1em;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: rgba(74, 14, 23, .9);
+  border: 1px solid rgba(227, 194, 157, .45);
+  color: #F5EFE6;
+}
+
+.lourvin-film-play {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: rgba(10, 11, 14, .68);
+  border: 1px solid rgba(227, 194, 157, .65);
+  color: #F5EFE6;
+  display: grid;
+  place-items: center;
+  font-size: .85rem;
+  transition: transform .35s var(--ease-out), background .35s;
+}
+
+.lourvin-film-card:hover .lourvin-film-play {
+  transform: translate(-50%, -50%) scale(1.12);
+  background: #7A182A;
+}
+
+.lourvin-film-body h3 {
+  font-family: 'Clash Display', 'IBM Plex Sans Arabic', sans-serif;
+  font-weight: 500;
+  font-size: clamp(1.15rem, 1.8vw, 1.45rem);
+  color: #F5EFE6;
+  line-height: 1.2;
+  margin-bottom: 8px;
+}
+
+.lourvin-film-body p {
+  color: #A7A19D;
+  font-size: .9rem;
+  line-height: 1.6;
+}
+
+/* Complete Brand Identity Gallery */
+.lourvin-identity-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.lourvin-asset-card {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #120D10;
+  border: 1px solid rgba(245, 239, 230, .1);
+  cursor: pointer;
+  transition: transform .45s var(--ease-out), border-color .45s, box-shadow .45s;
+}
+
+.lourvin-asset-card.wide {
+  grid-column: span 2;
+  aspect-ratio: 16 / 9;
+}
+
+.lourvin-asset-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(227, 194, 157, .55);
+  box-shadow: 0 22px 48px rgba(0, 0, 0, .55);
+}
+
+.lourvin-asset-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .85s var(--ease-out);
+}
+
+.lourvin-asset-card:hover img {
+  transform: scale(1.04);
+}
+
+.lourvin-asset-overlay {
+  position: absolute;
+  inset: 0;
+  padding: 16px;
+  background: linear-gradient(to top, rgba(10, 8, 10, .88) 0%, rgba(10, 8, 10, .15) 45%, rgba(10, 8, 10, .28) 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  opacity: .88;
+  transition: opacity .35s;
+}
+
+.lourvin-asset-card:hover .lourvin-asset-overlay {
+  opacity: 1;
+}
+
+.lourvin-asset-cat {
+  align-self: flex-start;
+  font-size: .56rem;
+  letter-spacing: .12em;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: rgba(14, 12, 14, .75);
+  border: 1px solid rgba(227, 194, 157, .35);
+  color: #E3C29D;
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+
+.lourvin-asset-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.lourvin-asset-foot h4 {
+  font-family: 'Clash Display', 'IBM Plex Sans Arabic', sans-serif;
+  font-weight: 500;
+  font-size: 1rem;
+  color: #F5EFE6;
+  line-height: 1.25;
+}
+
+.lourvin-asset-zoom {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  background: rgba(122, 24, 42, .9);
+  border: 1px solid rgba(227, 194, 157, .5);
+  color: #F5EFE6;
+  font-size: .85rem;
+}
+
+@media (max-width: 920px) {
+  .lourvin-films-grid {
+    grid-template-columns: 1fr;
+  }
+  .lourvin-identity-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .lourvin-meta-panel {
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 600px) {
+  .lourvin-film-card {
+    grid-template-columns: 118px 1fr;
+    gap: 14px;
+  }
+  .lourvin-identity-grid {
+    grid-template-columns: 1fr;
+  }
+  .lourvin-asset-card.wide {
+    grid-column: span 1;
+    aspect-ratio: 16 / 10;
+  }
+}
+
+html[dir="rtl"] .lourvin-film-body h3,
+html[dir="rtl"] .lourvin-asset-foot h4 {
+  font-family: 'IBM Plex Sans Arabic', sans-serif;
 }
 
 html[dir="rtl"] .story-modal-meta {

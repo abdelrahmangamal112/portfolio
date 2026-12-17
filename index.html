@@ -13,7 +13,7 @@
   <link href="https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600&f[]=general-sans@300,400,500&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="styles.css?v=20261214">
+  <link rel="stylesheet" href="styles.css?v=20261217c">
 </head>
 <body>
 
@@ -38,7 +38,6 @@
     <div class="nav-links">
       <a href="#latest" data-cursor="link" data-i18n="nav_latest">Latest</a>
       <a href="#work" data-cursor="link" data-i18n="nav_work">Work</a>
-      <a href="#vault" data-cursor="link" data-i18n="nav_vault">Latest Videos</a>
       <a href="#designs" data-cursor="link" data-i18n="nav_designs">Designs</a>
       <a href="#about" data-cursor="link" data-i18n="nav_about">About</a>
       <a href="#expertise" data-cursor="link" data-i18n="nav_expertise">Expertise</a>
@@ -142,7 +141,7 @@
           <p class="stories-sub" data-i18n="stories_sub">Tap any story to watch our newest productions from Kuwait and Saudi Arabia — hover to pause.</p>
         </div>
         <div class="stories-controls">
-          <span class="stories-count mono" data-i18n="stories_count">12 New Releases</span>
+          <span class="stories-count mono" data-i18n="stories_count">13 New Releases</span>
           <div class="stories-nav">
             <button class="story-arrow" id="storyPrevBtn" data-cursor="link" aria-label="Scroll stories left">←</button>
             <button class="story-arrow" id="storyNextBtn" data-cursor="link" aria-label="Scroll stories right">→</button>
@@ -180,28 +179,35 @@
     </div>
   </section>
 
-  <!-- ================= 02 — LATEST 15 AI VIDEOS (FULL DRIVE QUALITY) ================= -->
-  <section id="vault" style="padding-top:0">
+  <!-- ================= 02 — LOURVIN HAUTE PARFUMERIE (COMPLETE BRAND IDENTITY & FILMS) ================= -->
+  <section id="lourvin" class="lourvin-sec" style="padding-top:0">
     <div class="wrap">
-      <div class="eyebrow rv"><span class="mono" data-i18n="sec_vault_eye">02 — Latest Curated Productions (Top 15)</span></div>
-      <h2 class="title"><span class="line-rv"><span data-i18n="sec_vault_title">Latest <span class="b">AI Videos</span></span></span></h2>
-      <p class="sec-note rv" data-i18n="sec_vault_note">Showing our latest 15 featured productions only — a curated selection from 1000+ delivered projects.</p>
+      <div class="eyebrow rv"><span class="mono" data-i18n="sec_lourvin_eye">02 — Complete Brand Identity Case Study</span></div>
 
-      <div class="vault-controls rv">
-        <div class="filter-pills" id="categoryFilters">
-          <button class="filter-pill active" data-filter="all" data-cursor="link" data-i18n="filter_all">All</button>
-          <button class="filter-pill" data-filter="realestate" data-cursor="link">Real Estate</button>
-          <button class="filter-pill" data-filter="legal" data-cursor="link">Law &amp; Education</button>
-          <button class="filter-pill" data-filter="commercial" data-cursor="link">Commercial Brands</button>
-          <button class="filter-pill" data-filter="medical" data-cursor="link">Medical &amp; Clinics</button>
+      <div class="lourvin-hero-card rv">
+        <div class="lourvin-head">
+          <div class="lourvin-title-wrap">
+            <span class="lourvin-kicker mono" data-i18n="lourvin_kicker">Haute Parfumerie · Full Visual Identity &amp; AI Films</span>
+            <h2 class="title" style="margin-top:8px"><span class="line-rv"><span data-i18n="sec_lourvin_title">LOURVIN <span class="b">Identity</span></span></span></h2>
+            <p class="lourvin-desc" data-i18n="lourvin_desc">
+              A complete luxury perfume brand system crafted from scratch — spanning crest &amp; monogram design, deep burgundy &amp; cream color architecture, 3D bottle &amp; packaging mockups, print-ready stationery, social media kit, and two cinematic AI commercial films.
+            </p>
+          </div>
+          <div class="lourvin-meta-panel">
+            <div class="lourvin-swatches" aria-label="Brand color palette">
+              <div class="swatch"><i style="background:#4A0E17"></i><span>#4A0E17</span></div>
+              <div class="swatch"><i style="background:#F5EFE6"></i><span>#F5EFE6</span></div>
+              <div class="swatch"><i style="background:#141214"></i><span>#141214</span></div>
+            </div>
+            <div class="lourvin-actions">
+              <button class="btn solid magnetic" type="button" onclick="openModal('1g8K2491eqE7HvUa8JS36HmzBGk3SoOnK', true)" data-cursor="link" data-i18n="lourvin_btn_pdf">View Brand Guidelines PDF</button>
+            </div>
+          </div>
         </div>
-        <div class="vault-search">
-          <input type="text" id="searchInput" placeholder="Search client, doctor, brand..." />
-        </div>
-      </div>
 
-      <div class="vault-grid" id="vaultGrid">
-        <!-- Static thumbnail cards injected by app.js — Click to open modal -->
+        <div id="lourvinShowcase">
+          <!-- 2 AI Films + Full Brand Identity Showcase injected by app.js -->
+        </div>
       </div>
     </div>
   </section>
@@ -336,7 +342,7 @@
             <span class="story-modal-badge mono" id="storyModalRegion">KWT · KSA</span>
             <span class="story-modal-title" id="storyModalTitle"></span>
           </div>
-          <span class="story-modal-idx mono" id="storyModalIdx">01 / 12</span>
+          <span class="story-modal-idx mono" id="storyModalIdx">01 / 13</span>
         </div>
       </div>
       <button class="close" id="modalClose" aria-label="Close preview">Close ✕</button>
@@ -349,6 +355,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=20261214" defer></script>
+  <script src="app.js?v=20261217c" defer></script>
 </body>
 </html>
