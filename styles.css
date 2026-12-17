@@ -649,12 +649,12 @@ nav .btn {
 }
 
 .partner-btn {
-  flex: 1 1 110px;
+  flex: 1 1 92px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 8px;
-  padding: 10px 14px;
+  gap: 7px;
+  padding: 10px 12px;
   border-radius: 999px;
   font-family: 'IBM Plex Mono', 'IBM Plex Sans Arabic', monospace;
   font-size: .64rem;
