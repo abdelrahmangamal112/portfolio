@@ -91,13 +91,22 @@ const LATEST_STORIES = [
     region: "EGY · KSA"
   },
   {
-    id: "1muvxClsajG2wVyvStjkj7dx6uy5hekMM",
+    id: "1S_M7mE2PU_yTHwdDAJ1f4ZXIKM2FjPhN",
     type: "video",
-    brandEn: "Turbo Automotive",
-    brandAr: "تربو للسيارات",
-    subEn: "Automotive Showroom Reel",
-    subAr: "ريلز معرض السيارات",
-    region: "KSA · KWT"
+    brandEn: "Vera Napoli",
+    brandAr: "فيرا نابولي",
+    subEn: "Authentic Neapolitan Promo — 01",
+    subAr: "برومو بيتزا نابولي — 01",
+    region: "KSA"
+  },
+  {
+    id: "1QU-3NaqoP_lcQab3RYN348DnfrKljdS5",
+    type: "video",
+    brandEn: "Vera Napoli",
+    brandAr: "فيرا نابولي",
+    subEn: "Authentic Neapolitan Promo — 02",
+    subAr: "برومو بيتزا نابولي — 02",
+    region: "KSA"
   },
   {
     id: "1Hyo7KOCv7VhoQUdgmlhPmptrLoErDFLh",
@@ -143,25 +152,6 @@ const LATEST_STORIES = [
     brandAr: "السيف",
     subEn: "Fresh Market Commercial",
     subAr: "إعلان المنتجات الطازجة",
-    region: "KWT · KSA"
-  },
-  {
-    id: "1CI_fDqHfxounOBHrSHdqbTfY5i9fudry",
-    type: "video",
-    brightBoost: true,
-    brandEn: "Barq",
-    brandAr: "برق",
-    subEn: "Brand Story Reel",
-    subAr: "ريلز الحملة الإعلانية",
-    region: "KSA · KWT"
-  },
-  {
-    id: "1t_5Hlfsou7kxjiUxEd2eOWoMnEKYQBzA",
-    type: "video",
-    brandEn: "Luxury Spa",
-    brandAr: "سبا فاخر",
-    subEn: "Split-Screen Wellness Reel",
-    subAr: "ريلز العناية والاسترخاء",
     region: "KWT · KSA"
   }
 ];
@@ -1066,7 +1056,7 @@ const I18N = {
     stories_badge: "Latest Works · Kuwait & Saudi Arabia",
     stories_title: 'Latest <span class="b">Stories</span>',
     stories_sub: "Tap any story to watch our newest productions from Kuwait and Saudi Arabia — hover to pause.",
-    stories_count: "16 New Releases",
+    stories_count: "15 New Releases",
     sec_01_eye: "01 — Selected Work",
     sec_01_title: 'Featured <span class="b">projects</span>',
     sec_lourvin_eye: "02 — Complete Brand Identity Case Study",
@@ -1118,7 +1108,7 @@ const I18N = {
     stories_badge: "أحدث الأعمال · الكويت والسعودية",
     stories_title: 'أحدث <span class="b">الأعمال</span>',
     stories_sub: "اضغط على أي ستوري لمشاهدة أحدث أعمالنا من الكويت والسعودية — توقف مؤقتاً عند الوقوف بالماوس.",
-    stories_count: "16 عمل جديد",
+    stories_count: "15 عمل جديد",
     sec_01_eye: "01 — أعمال مختارة",
     sec_01_title: 'أبرز <span class="b">المشاريع</span>',
     sec_lourvin_eye: "02 — دراسة حالة هوية براند متكاملة",
