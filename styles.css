@@ -1017,6 +1017,34 @@ h1 .b {
   color: #F5EFE6;
 }
 
+/* ARKORA Design & Build Frame in Stories (Deep Emerald + Warm Architectural Gold) */
+.story-card.arkora-theme {
+  padding: 3.5px;
+  background: linear-gradient(135deg, #167559 0%, #D9BC82 42%, #0B3E30 75%, #249372 100%);
+  box-shadow: 0 18px 42px rgba(0, 0, 0, .58), 0 0 26px rgba(22, 117, 89, .4);
+}
+
+.story-card.arkora-theme:hover {
+  transform: translateY(-9px) scale(1.03);
+  box-shadow: 0 26px 56px rgba(0, 0, 0, .68), 0 0 38px rgba(217, 188, 130, .42);
+}
+
+.story-card.arkora-theme .story-pill {
+  background: linear-gradient(135deg, #115E48, #0A382B);
+  border: 1px solid rgba(217, 188, 130, .55);
+  color: #F4EFE4;
+}
+
+.story-card.arkora-theme .story-play {
+  border-color: rgba(217, 188, 130, .55);
+}
+
+.story-card.arkora-theme:hover .story-play {
+  background: #115E48;
+  border-color: #D9BC82;
+  color: #F4EFE4;
+}
+
 .story-inner {
   position: relative;
   width: 100%;

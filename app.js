@@ -51,6 +51,36 @@ const LATEST_STORIES = [
     region: "KWT"
   },
   {
+    id: "1182UgS0QpNezoW8fQOrNVYpwaksrJ1FV",
+    type: "video",
+    brandTheme: "arkora",
+    brandEn: "Arkora — Design & Build",
+    brandAr: "أركورا — للتصميم والبناء",
+    subEn: "Architectural Reel · Tight Cut",
+    subAr: "ريلز التصميم المعماري — 01",
+    region: "EGY · KSA"
+  },
+  {
+    id: "1UGlRcDbQTvv8Bj_kev9bfRx4LTgS29rP",
+    type: "video",
+    brandTheme: "arkora",
+    brandEn: "Arkora — Design & Build",
+    brandAr: "أركورا — للتصميم والبناء",
+    subEn: "Interior & Build Process",
+    subAr: "كواليس التصميم والتنفيذ — 02",
+    region: "EGY · KSA"
+  },
+  {
+    id: "1LmijFqKaWd2bxw0-vcA9FwTclSygozJy",
+    type: "video",
+    brandTheme: "arkora",
+    brandEn: "Arkora — Design & Build",
+    brandAr: "أركورا — للتصميم والبناء",
+    subEn: "Studio Concept & Execution",
+    subAr: "إبداع الاستوديو والتنفيذ — 03",
+    region: "EGY · KSA"
+  },
+  {
     id: "1w0e1klg1UqER1I8RR_MtRddz7Li8csGb",
     type: "video",
     brandTheme: "lourvin",
@@ -162,14 +192,14 @@ const FEATURED_EDITORIAL = [
   },
   {
     idx: "P—03",
-    id: "1TdHScd59dwK1RVxS8SHMfomEzWea7a9Y",
-    title: "Bariatric Surgeon — Thyroid & Weight Campaign",
-    titleAr: "جراحات السمنة — الغدة الدرقية والوزن",
-    desc: "Cinematic AI medical storytelling explaining the relationship between thyroid function and weight management with lifelike visual metaphors and engaging pacing.",
-    descAr: "فيديو طبي سينمائي بالذكاء الاصطناعي يوضح علاقة الغدة الدرقية بالوزن وجراحات السمنة بأسلوب بصري جذاب ومقنع.",
-    direction: "Direction — medical clarity with cinematic hooks.",
-    directionAr: "الإخراج — معلومة طبية دقيقة بمشهد سينمائي خاطف.",
-    tags: ["Medical & Bariatric", "AI Medical Film", "EGY · UAE"]
+    id: "1182UgS0QpNezoW8fQOrNVYpwaksrJ1FV",
+    title: "Arkora — Design & Build Commercial",
+    titleAr: "أركورا للتصميم والبناء — الريلز الإعلاني",
+    desc: "Tight-paced architectural & interior design reel engineered for high retention — blending emerald studio grading, crisp typography, and dynamic editorial rhythm.",
+    descAr: "ريلز إعلاني سريع الإيقاع لشركة أركورا للتصميم والبناء — يجمع بين التلوين الزمردي الفاخر، والإيقاع المونتاجي المشدود، وعرض الهوية المعمارية بأسلوب عصري.",
+    direction: "Direction — tight pacing, emerald grade & architectural clarity.",
+    directionAr: "الإخراج — إيقاع مشدود، تلوين زمردي فاخر وإبراز الهوية المعمارية.",
+    tags: ["Architecture & Design", "Tight Reel Edit", "EGY · KSA"]
   },
   {
     idx: "P—04",
@@ -1036,7 +1066,7 @@ const I18N = {
     stories_badge: "Latest Works · Kuwait & Saudi Arabia",
     stories_title: 'Latest <span class="b">Stories</span>',
     stories_sub: "Tap any story to watch our newest productions from Kuwait and Saudi Arabia — hover to pause.",
-    stories_count: "13 New Releases",
+    stories_count: "16 New Releases",
     sec_01_eye: "01 — Selected Work",
     sec_01_title: 'Featured <span class="b">projects</span>',
     sec_lourvin_eye: "02 — Complete Brand Identity Case Study",
@@ -1088,7 +1118,7 @@ const I18N = {
     stories_badge: "أحدث الأعمال · الكويت والسعودية",
     stories_title: 'أحدث <span class="b">الأعمال</span>',
     stories_sub: "اضغط على أي ستوري لمشاهدة أحدث أعمالنا من الكويت والسعودية — توقف مؤقتاً عند الوقوف بالماوس.",
-    stories_count: "13 عمل جديد",
+    stories_count: "16 عمل جديد",
     sec_01_eye: "01 — أعمال مختارة",
     sec_01_title: 'أبرز <span class="b">المشاريع</span>',
     sec_lourvin_eye: "02 — دراسة حالة هوية براند متكاملة",
