@@ -51,6 +51,26 @@ const LATEST_STORIES = [
     region: "KWT"
   },
   {
+    id: "1S_M7mE2PU_yTHwdDAJ1f4ZXIKM2FjPhN",
+    type: "video",
+    brandTheme: "napoli",
+    brandEn: "Vera Napoli",
+    brandAr: "فيرا نابولي",
+    subEn: "Authentic Neapolitan Promo — 01",
+    subAr: "برومو بيتزا نابولي — 01",
+    region: "KSA"
+  },
+  {
+    id: "1QU-3NaqoP_lcQab3RYN348DnfrKljdS5",
+    type: "video",
+    brandTheme: "napoli",
+    brandEn: "Vera Napoli",
+    brandAr: "فيرا نابولي",
+    subEn: "Authentic Neapolitan Promo — 02",
+    subAr: "برومو بيتزا نابولي — 02",
+    region: "KSA"
+  },
+  {
     id: "1182UgS0QpNezoW8fQOrNVYpwaksrJ1FV",
     type: "video",
     brandTheme: "arkora",
@@ -89,24 +109,6 @@ const LATEST_STORIES = [
     subEn: "The Essence Unveiled Reel",
     subAr: "ريلز الكشف عن العطر",
     region: "EGY · KSA"
-  },
-  {
-    id: "1S_M7mE2PU_yTHwdDAJ1f4ZXIKM2FjPhN",
-    type: "video",
-    brandEn: "Vera Napoli",
-    brandAr: "فيرا نابولي",
-    subEn: "Authentic Neapolitan Promo — 01",
-    subAr: "برومو بيتزا نابولي — 01",
-    region: "KSA"
-  },
-  {
-    id: "1QU-3NaqoP_lcQab3RYN348DnfrKljdS5",
-    type: "video",
-    brandEn: "Vera Napoli",
-    brandAr: "فيرا نابولي",
-    subEn: "Authentic Neapolitan Promo — 02",
-    subAr: "برومو بيتزا نابولي — 02",
-    region: "KSA"
   },
   {
     id: "1Hyo7KOCv7VhoQUdgmlhPmptrLoErDFLh",
@@ -1032,15 +1034,15 @@ document.querySelectorAll('[data-count]').forEach(el => sio.observe(el));
 const I18N = {
   en: {
     nav_latest: "Latest",
-    nav_work: "Work",
+    nav_work: "AI Videos",
     nav_lourvin: "Lourvin",
     nav_designs: "Designs",
     nav_about: "About",
     nav_expertise: "Expertise",
     nav_contact: "Contact",
-    hero_kick: "EGY · KSA · UAE · AI Film & Design · 2026",
+    hero_kick: "EGY · KSA · KWT · AI Film & Design · 2026",
     hero_h1_line2: 'Visual stories in <span class="b">AI motion.</span>',
-    hero_sub: "AI Video Maker (2+ Years) & Senior Graphic Designer (3+ Years) crafting high-converting AI commercials, medical explainers, real estate films, and brand identities across Egypt, Saudi Arabia, and the UAE.",
+    hero_sub: "AI Video Maker (2+ Years) & Senior Graphic Designer (3+ Years) crafting high-converting AI commercials, medical explainers, real estate films, and brand identities across Egypt, Saudi Arabia, and Kuwait.",
     btn_view_work: "View Selected Work",
     btn_msg_whatsapp: "Message on WhatsApp",
     partner_kicker: "Creative Partner · Script & Content",
@@ -1071,7 +1073,7 @@ const I18N = {
     about_lead_1: "I direct visual attention.",
     about_lead_2: "Every prompt, every frame, every",
     about_lead_3: 'design has a <span class="b">commercial purpose.</span>',
-    about_more: "I'm Abdelrahman Gamal — an AI Video Maker (2+ years) and Senior Graphic Designer (3+ years) serving clients across Egypt, Saudi Arabia, and the UAE. With 1000+ projects delivered, I specialize in turning complex commercial concepts into cinematic AI-driven films, medical awareness campaigns, real estate promos, and cohesive visual identities that look unmistakably premium.",
+    about_more: "I'm Abdelrahman Gamal — an AI Video Maker (2+ years) and Senior Graphic Designer (3+ years) serving clients across Egypt, Saudi Arabia, and Kuwait. With 1000+ projects delivered, I specialize in turning complex commercial concepts into cinematic AI-driven films, medical awareness campaigns, real estate promos, and cohesive visual identities that look unmistakably premium.",
     fact_proj_k: "Projects Delivered",
     sec_03_eye: "05 — Expertise & AI Tools",
     sec_03_title: 'What I <span class="b">deliver</span>',
@@ -1084,15 +1086,15 @@ const I18N = {
   },
   ar: {
     nav_latest: "أحدث الأعمال",
-    nav_work: "أبرز الأعمال",
+    nav_work: "فيديوهات AI",
     nav_lourvin: "براند لورفين",
     nav_designs: "التصميمات",
     nav_about: "عني",
     nav_expertise: "الخبرات والأدوات",
     nav_contact: "تواصل",
-    hero_kick: "مصر · السعودية · الإمارات · صناعة فيديو AI وتصميم · 2026",
+    hero_kick: "مصر · السعودية · الكويت · صناعة فيديو AI وتصميم · 2026",
     hero_h1_line2: 'قصص بصرية تنبض <span class="b">بالذكاء الاصطناعي.</span>',
-    hero_sub: "صانع فيديوهات بالذكاء الاصطناعي (خبرة سنتين) ومصمم جرافيك أول (3+ سنوات) أقدم إعلانات سينمائية، وحملات طبية وعقارية وهويات بصرية في مصر والسعودية والإمارات.",
+    hero_sub: "صانع فيديوهات بالذكاء الاصطناعي (خبرة سنتين) ومصمم جرافيك أول (3+ سنوات) أقدم إعلانات سينمائية، وحملات طبية وعقارية وهويات بصرية في مصر والسعودية والكويت.",
     btn_view_work: "استعراض الأعمال المختارة",
     btn_msg_whatsapp: "تواصل عبر واتساب",
     partner_kicker: "شريكة الإبداع · المحتوى والسكريبت",
@@ -1123,7 +1125,7 @@ const I18N = {
     about_lead_1: "أوجّه الانتباه البصري.",
     about_lead_2: "كل مشهد، وكل كادر، وكل",
     about_lead_3: 'تصميم يخدم <span class="b">هدفاً إعلانياً واضحاً.</span>',
-    about_more: "أنا عبدالرحمن جمال — صانع فيديوهات بالذكاء الاصطناعي (خبرة سنتين) ومصمم جرافيك (خبرة 3+ سنوات) في مصر والسعودية والإمارات. مع أكثر من +1000 مشروع تم تنفيذه، أتخصص في تحويل الأفكار الإعلانية إلى أفلام سينمائية متكاملة بالـ AI، وحملات طبية وعقارية وهويات بصرية احترافية.",
+    about_more: "أنا عبدالرحمن جمال — صانع فيديوهات بالذكاء الاصطناعي (خبرة سنتين) ومصمم جرافيك (خبرة 3+ سنوات) في مصر والسعودية والكويت. مع أكثر من +1000 مشروع تم تنفيذه، أتخصص في تحويل الأفكار الإعلانية إلى أفلام سينمائية متكاملة بالـ AI، وحملات طبية وعقارية وهويات بصرية احترافية.",
     fact_proj_k: "عدد المشاريع",
     sec_03_eye: "05 — الخبرات ومنظومة أدوات الـ AI",
     sec_03_title: 'ماذا <span class="b">أقدم</span>',

@@ -513,11 +513,11 @@ nav .btn {
   padding: 136px var(--pad) clamp(44px, 7vh, 84px);
 }
 
-/* Hero Bento Grid: Main Intro (~66%) + Creative Partner Side Card (~34%) */
+/* Hero Bento Grid: Main Intro + Compact Creative Partner Side Card */
 .hero-bento {
   display: grid;
-  grid-template-columns: minmax(0, 1.95fr) minmax(290px, 1fr);
-  gap: clamp(18px, 2.4vw, 28px);
+  grid-template-columns: minmax(0, 2.35fr) minmax(250px, 310px);
+  gap: clamp(16px, 2.2vw, 26px);
   align-items: end;
 }
 
@@ -534,12 +534,12 @@ nav .btn {
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, .08), 0 24px 60px rgba(0, 0, 0, .4);
 }
 
-/* Creative Partner Bento Card — Rana Nasser (30–35% Side Column) */
+/* Creative Partner Bento Card — Rana Nasser (Compact Side Card) */
 .partner-card {
   position: relative;
   overflow: hidden;
-  padding: clamp(22px, 2.6vw, 30px);
-  border-radius: 24px;
+  padding: clamp(16px, 1.8vw, 22px);
+  border-radius: 20px;
   background: linear-gradient(165deg, rgba(16, 18, 26, .58), rgba(10, 11, 14, .42));
   -webkit-backdrop-filter: blur(20px) saturate(1.4);
   backdrop-filter: blur(20px) saturate(1.4);
@@ -553,8 +553,8 @@ nav .btn {
   position: absolute;
   top: -40px;
   right: -40px;
-  width: 150px;
-  height: 150px;
+  width: 130px;
+  height: 130px;
   border-radius: 50%;
   background: radial-gradient(circle, rgba(61, 91, 255, .24), transparent 70%);
   pointer-events: none;
@@ -568,16 +568,16 @@ nav .btn {
 .partner-kicker {
   display: flex;
   align-items: center;
-  gap: 9px;
+  gap: 8px;
   color: var(--blue);
-  font-size: .62rem;
-  letter-spacing: .14em;
-  margin-bottom: 18px;
+  font-size: .56rem;
+  letter-spacing: .12em;
+  margin-bottom: 12px;
 }
 
 .partner-kicker i {
-  width: 6px;
-  height: 6px;
+  width: 5px;
+  height: 5px;
   border-radius: 50%;
   background: var(--blue);
   font-style: normal;
@@ -586,13 +586,13 @@ nav .btn {
 }
 
 .partner-head {
-  margin-bottom: 14px;
+  margin-bottom: 10px;
 }
 
 .partner-identity h2 {
   font-family: 'Clash Display', 'IBM Plex Sans Arabic', sans-serif;
   font-weight: 500;
-  font-size: clamp(1.35rem, 2vw, 1.7rem);
+  font-size: clamp(1.18rem, 1.6vw, 1.42rem);
   line-height: 1.12;
   color: var(--text);
 }
@@ -603,17 +603,17 @@ nav .btn {
 
 .partner-role {
   display: block;
-  margin-top: 4px;
-  font-size: .6rem;
-  letter-spacing: .12em;
+  margin-top: 3px;
+  font-size: .55rem;
+  letter-spacing: .1em;
   color: var(--muted);
 }
 
 .partner-desc {
   color: #C3C8D8;
-  font-size: .88rem;
-  line-height: 1.65;
-  margin-bottom: 18px;
+  font-size: .8rem;
+  line-height: 1.52;
+  margin-bottom: 12px;
 }
 
 .partner-desc strong {
@@ -624,16 +624,16 @@ nav .btn {
 .partner-tags {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 6px;
 }
 
 .partner-tags span {
   font-family: 'IBM Plex Mono', 'IBM Plex Sans Arabic', monospace;
-  font-size: .6rem;
-  letter-spacing: .08em;
+  font-size: .54rem;
+  letter-spacing: .06em;
   text-transform: uppercase;
   color: var(--text);
-  padding: 5px 11px;
+  padding: 4px 9px;
   border-radius: 999px;
   background: rgba(61, 91, 255, .12);
   border: 1px solid rgba(61, 91, 255, .3);
@@ -642,23 +642,23 @@ nav .btn {
 .partner-actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
-  margin-top: 18px;
-  padding-top: 16px;
+  gap: 7px;
+  margin-top: 12px;
+  padding-top: 12px;
   border-top: 1px solid rgba(255, 255, 255, .07);
 }
 
 .partner-btn {
-  flex: 1 1 92px;
+  flex: 1 1 76px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 7px;
-  padding: 10px 12px;
+  gap: 5px;
+  padding: 8px 10px;
   border-radius: 999px;
   font-family: 'IBM Plex Mono', 'IBM Plex Sans Arabic', monospace;
-  font-size: .64rem;
-  letter-spacing: .1em;
+  font-size: .58rem;
+  letter-spacing: .08em;
   text-transform: uppercase;
   color: var(--text);
   background: rgba(255, 255, 255, .04);
@@ -691,7 +691,7 @@ nav .btn {
     align-items: stretch;
   }
   .partner-card {
-    max-width: 560px;
+    max-width: 420px;
   }
 }
 
@@ -1043,6 +1043,34 @@ h1 .b {
   background: #115E48;
   border-color: #D9BC82;
   color: #F4EFE4;
+}
+
+/* VERA NAPOLI Brand Frame in Stories (Neapolitan Terracotta + Warm Oven Gold) */
+.story-card.napoli-theme {
+  padding: 3.5px;
+  background: linear-gradient(135deg, #C84B24 0%, #F4B95A 42%, #7D2212 75%, #E07B39 100%);
+  box-shadow: 0 18px 42px rgba(0, 0, 0, .58), 0 0 26px rgba(200, 75, 36, .42);
+}
+
+.story-card.napoli-theme:hover {
+  transform: translateY(-9px) scale(1.03);
+  box-shadow: 0 26px 56px rgba(0, 0, 0, .68), 0 0 38px rgba(244, 185, 90, .44);
+}
+
+.story-card.napoli-theme .story-pill {
+  background: linear-gradient(135deg, #B83D19, #7D2212);
+  border: 1px solid rgba(244, 185, 90, .6);
+  color: #FFF5E6;
+}
+
+.story-card.napoli-theme .story-play {
+  border-color: rgba(244, 185, 90, .6);
+}
+
+.story-card.napoli-theme:hover .story-play {
+  background: #B83D19;
+  border-color: #F4B95A;
+  color: #FFF5E6;
 }
 
 .story-inner {
@@ -2634,6 +2662,58 @@ html[dir="rtl"] .story-pill {
 html[dir="rtl"] .lourvin-film-body h3,
 html[dir="rtl"] .lourvin-asset-foot h4 {
   font-family: 'IBM Plex Sans Arabic', sans-serif;
+}
+
+/* Fix Arabic letter-spacing / ligatures on .mono & UI pills in RTL */
+html[dir="rtl"] .mono,
+html[dir="rtl"] .nav-links a,
+html[dir="rtl"] .btn,
+html[dir="rtl"] .proj .meta span,
+html[dir="rtl"] .lourvin-kicker,
+html[dir="rtl"] .lourvin-subhead,
+html[dir="rtl"] .lourvin-film-tag,
+html[dir="rtl"] .lourvin-asset-cat,
+html[dir="rtl"] .stories-live,
+html[dir="rtl"] .stories-count,
+html[dir="rtl"] .partner-kicker,
+html[dir="rtl"] .partner-role,
+html[dir="rtl"] .dc-pill {
+  font-family: 'IBM Plex Sans Arabic', sans-serif;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+
+html[dir="rtl"] .mono {
+  font-size: .82rem;
+}
+
+html[dir="rtl"] .nav-links a {
+  font-size: .84rem;
+}
+
+/* Fix RTL alignment in Featured Projects (.proj) so Arabic text starts from the right */
+html[dir="rtl"] .proj > * {
+  direction: rtl;
+  text-align: right;
+}
+
+html[dir="rtl"] .proj .info p {
+  text-align: right;
+}
+
+/* Prevent big Arabic headlines from clipping ascenders/descenders or edges */
+html[dir="rtl"] h1,
+html[dir="rtl"] h2.title,
+html[dir="rtl"] .stories-title,
+html[dir="rtl"] .contact h2.big {
+  line-height: 1.28;
+  letter-spacing: 0;
+}
+
+html[dir="rtl"] .line-rv {
+  overflow: hidden;
+  padding-block: .14em;
+  margin-block: -.14em;
 }
 
 html[dir="rtl"] .story-modal-meta {
